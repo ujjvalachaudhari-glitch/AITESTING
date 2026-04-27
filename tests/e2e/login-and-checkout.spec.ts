@@ -55,7 +55,7 @@ test.describe('Login and Checkout Flow', () => {
     const checkoutTitle = page.locator('h1, h2, div').filter({ hasText: /checkout|confirm/i });
     await expect(checkoutTitle).toBeVisible({ timeout: 10000 });
 
-    // Complete checkout by clicking confirm or place order button
+    // Complete checkout by clicking confirm or place order button for second test
     const confirmButton = page.locator('button:has-text("Confirm Order"), button:has-text("Place Order"), button:has-text("Submit")').first();
     if (await confirmButton.isVisible()) {
       await confirmButton.click();
