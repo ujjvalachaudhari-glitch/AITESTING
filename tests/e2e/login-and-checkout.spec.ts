@@ -62,7 +62,7 @@ test.describe('Login and Checkout Flow', () => {
       await page.waitForLoadState('networkidle');
     }
 
-    // Step 9: Verify success message confirming product was added to cart
+    // Step 9: Verify success message confirming product was added to cart for testing 
     const successMessage = page.locator('div').filter({ hasText: /success|order.*placed|thank you/i }).first();
     await expect(successMessage).toBeVisible({ timeout: 10000 });
 
